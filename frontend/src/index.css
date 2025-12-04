@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base Styles ---------- */
+@layer base {
+  body {
+    @apply bg-[#F5F7FA] text-gray-900;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ---------- Components ---------- */
+@layer components {
+  /* Glass effect card */
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md rounded-2xl shadow-lg border border-white/20;
+  }
+
+  .glass-card-hover {
+    @apply transition-all duration-300 hover:shadow-2xl hover:scale-[1.02];
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply bg-gradient-to-r from-[#3F51B5] to-[#5C6BC0] text-white px-6 py-3 rounded-xl font-semibold 
+           shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-gradient-to-r from-[#FF4081] to-[#F50057] text-white px-6 py-3 rounded-xl font-semibold 
+           shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 active:scale-95;
+  }
+
+  /* Inputs */
+  .input-modern {
+    @apply w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#3F51B5] 
+           focus:ring-2 focus:ring-[#3F51B5]/20 transition-all duration-200 outline-none;
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-[#3F51B5] to-[#FF4081] bg-clip-text text-transparent;
+  }
+}
